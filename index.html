@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>lab9</title>
+    <script src="script.js" defer></script>
+    <link rel="icon" type="image/png" href="./pic/favicon.png" sizes="32x32">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body onload="init()">
+<button type="button" id="themeBtn" onclick="toggleTheme()">🌙 / ☀️</button>
+<div class="app">
+    <div class="user" id="userBlock">
+        <p id="user">User</p>
+        <div class="score" id="userScore">0</div>
+        <div class="card" id="userCard"></div>
+    </div>
+    <div class="btn">
+        <p id="attempt">Спроба 0 з 3</p>
+        <button type="button" id="btn" onclick="generate()">Generate</button>
+        <button type="button" id="btn2" onclick="reset()">RESET</button>
+    </div>
+    <div class="machine" id="machineBlock">
+        <p>Computer</p>
+        <div class="score" id="machineScore">0</div>
+        <div class="card" id="machineCard"></div>
+    </div>
+</div>
+</body>
+</html>
